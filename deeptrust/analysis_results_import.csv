@@ -1,0 +1,6 @@
+id,scan_id,media_type,file_name,verdict,confidence,fake_probability,model_used,anomalies,created_at
+a1b1c1d1-1111-2222-3333-444455556666,f47ac10b-58cc-4372-a567-0e02b2c3d479,image,ceo_address_frame_01.jpg,FAKE,94.2,0.942,EfficientNet-B4,"[""Facial boundary artifacts"", ""Eye reflection inconsistency""]",2026-03-13 22:45:12
+a2b2c2d2-1111-2222-3333-444455556666,f47ac10b-58cc-4372-a567-0e02b2c3d479,audio,address_audio.wav,AI GENERATED,89.5,0.895,Wav2Vec2-Large,"[""Unnatural prosody"", ""GAN artifact 4-8kHz""]",2026-03-13 22:45:12
+a3b3c3d3-1111-2222-3333-444455556666,b2d1c3a4-1234-4a5b-6c7d-8e9f0a1b2c3d,video,marketing_interview.mp4,REAL,98.1,0.019,EfficientNet-B4 per-frame,[],2026-03-13 23:10:05
+a4b4c4d4-1111-2222-3333-444455556666,c5e6f7g8-9012-4h5i-6j7k-8l9m0n1o2p3q,image,profile_photo.webp,REAL,87.4,0.126,EfficientNet-B4,[],2026-03-13 23:15:30
+a5b5c5d5-1111-2222-3333-444455556666,d6e7f8g9-0123-4i5j-6k7l-8m9n0o1p2q3r,audio,voice_note.mp3,AI GENERATED,72.1,0.721,Wav2Vec2-Large,"[""Temporal inconsistency""]",2026-03-13 23:20:45

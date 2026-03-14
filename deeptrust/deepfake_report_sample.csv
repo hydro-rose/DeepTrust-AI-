@@ -1,0 +1,6 @@
+scan_id,timestamp,media_type,file_name,verdict,confidence,trust_score,risk_level,model_used,anomalies
+f47ac10b-58cc-4372-a567-0e02b2c3d479,2026-03-13 22:45:12,image,ceo_address_frame_01.jpg,FAKE,94.2,15,HIGH RISK,EfficientNet-B4 (deepfake-image-detector),"Facial boundary artifacts detected, Eye reflection inconsistency"
+f47ac10b-58cc-4372-a567-0e02b2c3d479,2026-03-13 22:45:12,audio,address_audio.wav,AI GENERATED,89.5,15,HIGH RISK,Wav2Vec2-Large (audio deepfake),"Unnatural prosody pattern, GAN artifact in 4–8kHz range"
+b2d1c3a4-1234-4a5b-6c7d-8e9f0a1b2c3d,2026-03-13 23:10:05,video,marketing_interview.mp4,REAL,98.1,98,LOW RISK,EfficientNet-B4 per-frame (avg aggregation),None
+c5e6f7g8-9012-4h5i-6j7k-8l9m0n1o2p3q,2026-03-13 23:15:30,image,profile_photo.webp,REAL,87.4,87,LOW RISK,EfficientNet-B4 (deepfake-image-detector),None
+d6e7f8g9-0123-4i5j-6k7l-8m9n0o1p2q3r,2026-03-13 23:20:45,audio,voice_note.mp3,AI GENERATED,72.1,28,HIGH RISK,Wav2Vec2-Large (audio deepfake),"Temporal inconsistency detected"

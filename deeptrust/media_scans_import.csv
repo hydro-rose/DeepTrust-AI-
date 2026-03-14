@@ -1,0 +1,5 @@
+id,user_id,session_id,trust_score,risk_level,files_analyzed,created_at
+f47ac10b-58cc-4372-a567-0e02b2c3d479,,session_99,15,HIGH RISK,"[""ceo_address_frame_01.jpg"", ""address_audio.wav""]",2026-03-13 22:45:12
+b2d1c3a4-1234-4a5b-6c7d-8e9f0a1b2c3d,,session_101,98,LOW RISK,"[""marketing_interview.mp4""]",2026-03-13 23:10:05
+c5e6f7g8-9012-4h5i-6j7k-8l9m0n1o2p3q,,session_102,87,LOW RISK,"[""profile_photo.webp""]",2026-03-13 23:15:30
+d6e7f8g9-0123-4i5j-6k7l-8m9n0o1p2q3r,,session_103,28,HIGH RISK,"[""voice_note.mp3""]",2026-03-13 23:20:45
